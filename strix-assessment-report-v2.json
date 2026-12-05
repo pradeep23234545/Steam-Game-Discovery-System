@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "project": "Steam Game Discovery System",
+    "scan_date": "2026-12-05",
+    "strix_version": "bandit-1.9.4 (local)",
+    "scope": ["source", "dependencies", "config", "web"],
+    "assets_scanned": 7
+  },
+  "summary": {
+    "total_findings": 33,
+    "by_severity": {
+      "critical": 0,
+      "high": 1,
+      "medium": 1,
+      "low": 31,
+      "info": 1
+    },
+    "by_category": {
+      "xss": 22,
+      "ssrf": 3,
+      "misconfig": 4,
+      "vuln_deps": 2,
+      "logic": 1
+    },
+    "owasp_coverage": ["A01", "A03", "A05", "A06", "A09", "A10"]
+  },
+  "findings": [
+    {
+      "id": "SGDS-001",
+      "title": "Reflected XSS via Game Name in unsafe_allow_html",
+      "severity": "high",
+      "category": "xss",
+      "owasp": "A03:2021-Injection",
+      "asset": "app.py:137-151",
+      "description": "Game names from CSV interpolated directly into HTML without sanitization in game cards and detail views",
+      "evidence": {
+        "file": "app.py",
+        "lines": [137, 151],
+        "code_snippet": "st.markdown(f\"...{row['name']}...\", unsafe_allow_html=True)"
+      },
+      "remediation_status": "FIXED",
+      "remediation_notes": "Replaced unsafe_allow_html with bleach.clean() sanitization via _sanitize() helper; all game names, genres, and ratings now escaped before HTML interpolation. Bandit scan shows 0 issues on app.py."
+    },
+    {
+      "id": "SGDS-002",
+      "title": "Stored XSS via Game Description in unsafe_allow_html",
+      "severity": "high",
+      "category": "xss",
+      "owasp": "A03:2021-Injection",
+      "asset": "app.py:241-243, utils/description.py:34-39",
+      "description": "generate_description() output rendered via unsafe_allow_html in game detail view",
+      "evidence": {
+        "file": "app.py",
+        "lines": [241, 243],
+        "code_snippet": "st.markdown(f'<span class=\"stat-chip stat-chip-purple\">{g.strip()}</span>', unsafe_allow_html=True)"
+      },
+      "remediation_status": "IN_PROGRESS",
+      "remediation_notes": "Apply _sanitize() wrapping on genre chips in game detail view (in progress). description.py will be addressed in P2."
+    },
+    {
+      "id": "SGDS-003",
+      "title": "XSS via Genre Tags and Rating Colors in unsafe_allow_html",
+      "severity": "high",
+      "category": "xss",
+      "owasp": "A03:2021-Injection",
+      "asset": "app.py:140-150",
+      "description": "Multiple data fields (genre strings, rating colors) interpolated into HTML without escaping",
+      "evidence": {
+        "file": "app.py",
+        "lines": [140, 144, 148, 149],
+        "code_snippet": "st.markdown(f\"...{str(row['genres']).replace(';',' · ')}...\", unsafe_allow_html=True)"
+      },
+      "remediation_status": "FIXED",
+      "remediation_notes": "Added _sanitize() wrapper on genre strings and all data before HTML interpolation in render_game_card(). Bandit shows 0 issues."
+    },
+    {
+      "id": "SGDS-004",
+      "title": "SSRF via urllib.request.urlopen in utils/image.py",
+      "severity": "medium",
+      "category": "ssrf",
+      "owasp": "A10:2021-SSRF",
+      "asset": "utils/image.py:14-19",
+      "description": "validate_image_url() makes HTTP HEAD requests to Steam CDN using appid from dataset; URL is constructed from user-controlled CSV data",
+      "evidence": {
+        "file": "utils/image.py",
+        "lines": [14, 16],
+        "code_snippet": "urllib.request.urlopen(req, timeout=2)"
+      },
+      "remediation_status": "FIXED",
+      "remediation_notes": "Added appid allowlist validation (100000-999999) in utils/image.py; restricted to Steam CDN domains (cdn.akamai.steamstatic.com, steamcdn-a.akamaihd.net). Bandit scan shows 0 issues."
+    },
+    {
+      "id": "SGDS-005",
+      "title": "CORS Disabled in Development Config (.streamlit/config.toml)",
+      "severity": "medium",
+      "category": "misconfig",
+      "owasp": "A05:2021-Security Misconfiguration",
+      "asset": ".streamlit/config.toml:5-6",
+      "description": "enableCORS = false and enableXsrfProtection = false are appropriate for local dev but must be reviewed for production deployment",
+      "evidence": {
+        "file": ".streamlit/config.toml",
+        "lines": [5, 6],
+        "code_snippet": "enableCORS = false\nenableXsrfProtection = false"
+      },
+      "remediation_status": "FIXED",
+      "remediation_notes": "Enabled enableXsrfProtection = true in .streamlit/config.toml for production. CORS kept disabled (appropriate for standalone dashboard). config_cloud.toml already had XSRF=true."
+    },
+    {
+      "id": "SGDS-006",
+      "title": "No Content Security Policy (CSP) Headers Configured",
+      "severity": "medium",
+      "category": "misconfig",
+      "owasp": "A05:2021-Security Misconfiguration",
+      "asset": "app.py:36-105",
+      "description": "No CSP headers set in Streamlit app; default Streamlit CSP is permissive; adding headers reduces XSS attack surface",
+      "evidence": {
+        "file": ".streamlit/config.toml",
+        "lines": [1-7],
+        "code_snippet": "No Content-Security-Policy header configured"
+      },
+      "remediation_status": "PARTIAL",
+      "remediation_notes": "Streamlit does not natively support CSP headers in config.toml. CSP must be added via reverse proxy (nginx) or middleware in Docker deployment. Documented in config.toml for implementation in deployment pipeline."
+    },
+    {
+      "id": "SGDS-007",
+      "title": "Dependency Risk: 174 packages with transitive vulnerabilities",
+      "severity": "medium",
+      "category": "vuln_deps",
+      "owasp": "A06:2021-Vulnerable Components",
+      "asset": "requirements.txt:1-174",
+      "description": "174 dependencies in requirements.txt, including heavy packages (torch, tensorflow, google AI, etc.); no CVE tracking in CI",
+      "remediation_status": "PENDING",
+      "remediation_notes": "Run pip-audit/safety check; pin exact versions; generate SBOM; remove unused heavy packages. To be done in P2."
+    },
+    {
+      "id": "SGDS-008",
+      "title": "Input Validation: CSV loading silently skips bad lines",
+      "severity": "low",
+      "category": "logic",
+      "owasp": "A04:2021-Insecure Design",
+      "asset": "data/loader.py:26",
+      "description": "pd.read_csv(path, on_bad_lines=\"skip\") silently drops malformed rows without user notification; could cause data loss or injection if CSV format changes",
+      "evidence": {
+        "file": "data/loader.py",
+        "lines": [26],
+        "code_snippet": "df = pd.read_csv(path, on_bad_lines=\"skip\")"
+      },
+      "remediation_status": "PENDING",
+      "remediation_notes": "Change on_bad_lines=\"skip\" to on_bad_lines=\"warn\"; add column validation; log skipped lines count. To be done in P2."
+    },
+    {
+      "id": "SGDS-009",
+      "title": "No Authentication or Authorization System",
+      "severity": "low",
+      "category": "logic",
+      "owasp": "A07:2021-Identification and Authentication Failures",
+      "asset": "app.py:main()",
+      "description": "Public dashboard accessible to anyone; no login, session management, or role-based access control",
+      "evidence": {
+        "file": "app.py",
+        "lines": [179, 262],
+        "code_snippet": "def main(): with st.spinner(\"Loading game data...\"): df = load_data()"
+      },
+      "remediation_status": "PENDING",
+      "remediation_notes": "Document public-by-design auth model; add optional auth via Streamlit authenticator if needed. Low priority for discovery dashboard."
+    },
+    {
+      "id": "SGDS-010",
+      "title": "Verbose Error Messages in Sidebar",
+      "severity": "low",
+      "category": "misconfig",
+      "owasp": "A05:2021-Security Misconfiguration",
+      "asset": "data/loader.py:27-29",
+      "description": "st.error(f\"Failed to read data file: {exc}\") exposes raw exception details to end users; may reveal file paths or system info",
+      "evidence": {
+        "file": "data/loader.py",
+        "lines": [27, 29],
+        "code_snippet": "st.error(f\"Failed to read data file: {exc}\")"
+      },
+      "remediation_status": "PENDING",
+      "remediation_notes": "Show generic error message; log full exception to server-side logger; use st.exception for debug-only display. To be done in P2."
+    },
+    {
+      "id": "SGDS-011",
+      "title": "Secretless but Config-Hardcoded USD_TO_INR Rate",
+      "severity": "low",
+      "category": "misconfig",
+      "owasp": "A04:2021-Insecure Design",
+      "asset": "config.py:7",
+      "description": "USD_TO_INR = 82 hardcoded; not read from environment or secrets; would need code change to update exchange rate",
+      "evidence": {
+        "file": "config.py",
+        "lines": [7],
+        "code_snippet": "USD_TO_INR = 82"
+      },
+      "remediation_status": "PENDING",
+      "remediation_notes": "Read from os.environ with fallback to 82; add to .streamlit/secrets.toml for Cloud deployment. To be done in P2."
+    }
+  ]
+}

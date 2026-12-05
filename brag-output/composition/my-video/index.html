@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/TextPlugin.min.js"></script>
+    <style>
+      @font-face {
+        font-family: 'Russo One';
+        font-style: normal;
+        font-weight: 400;
+        src: url('assets/fonts/russo-one.ttf') format('truetype');
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Chakra Petch';
+        font-style: normal;
+        font-weight: 400;
+        src: url('assets/fonts/chakra-petch.ttf') format('truetype');
+        font-display: swap;
+      }
+      :root {
+        --ground: #0F0F23;
+        --ground-gradient: linear-gradient(135deg, #0F0F23 0%, #1E1C35 50%, #0F0F23 100%);
+        --font-display: 'Russo One', sans-serif;
+        --font-body: 'Chakra Petch', sans-serif;
+        --foreground: #E2E8F0;
+        --muted: #94A3B8;
+        --muted-foreground: #64748B;
+        --primary: #7C3AED;
+        --secondary: #A78BFA;
+        --accent: #F43F5E;
+        --border: #4C1D95;
+        --color-card: #1E1C35;
+        --color-border: #4C1D95;
+        --color-foreground: #E2E8F0;
+        --color-primary: #7C3AED;
+        --color-accent: #F43F5E;
+        --ink: #E2E8F0;
+        --chip-purple-bg: rgba(167,139,250,0.25);
+        --chip-purple-border: rgba(167,139,250,0.5);
+        --chip-purple-text: #c4b5fd;
+        --chip-green-bg: rgba(16,185,129,0.25);
+        --chip-green-border: rgba(16,185,129,0.5);
+        --chip-green-text: #6ee7b7;
+        --chip-amber-bg: rgba(244,63,94,0.25);
+        --chip-amber-border: rgba(244,63,94,0.5);
+        --chip-amber-text: #fca5a5;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground-gradient);
+        font-family: var(--font-body);
+      }
+      #composition-root {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        background: var(--ground-gradient);
+      }
+      .card-image {
+        width: 100%;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #4A90D9 0%, #2C5AA0 100%);
+        margin-bottom: 10px;
+      }
+      /* === SCENE 1: HERO HOOK === */
+      #scene-hero {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+      #hero-banner {
+        position: absolute;
+        left: 5%;
+        top: 10%;
+        padding: 48px 64px;
+        background: linear-gradient(135deg, rgba(124,58,237,0.25), rgba(244,63,94,0.18));
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        box-shadow: 0 20px 40px rgba(124,58,237,0.15);
+        color: var(--ink);
+      }
+      #hero-banner h1 {
+        font-family: var(--font-display);
+        font-size: 2.5rem;
+        font-weight: 900;
+        color: var(--ink);
+        letter-spacing: 0.02em;
+        margin-bottom: 8px;
+        background: linear-gradient(90deg,#fff,#A78BFA,#F43F5E);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        line-height: 1.1;
+        opacity: 1;
+      }
+      #hero-banner .subtitle {
+        color: var(--foreground);
+        font-size: 1.3rem;
+        font-weight: 500;
+        opacity: 1;
+      }
+      #hero-banner .metric-chips {
+        display: flex;
+        gap: 16px;
+        margin-top: 24px;
+        flex-wrap: wrap;
+      }
+      .metric-chip {
+        background: var(--chip-purple-bg);
+        border: 1px solid var(--chip-purple-border);
+        border-radius: 20px;
+        padding: 10px 20px;
+        font-size: 1.3rem;
+        color: var(--chip-purple-text);
+        font-weight: 600;
+      }
+      .metric-chip.green { background: var(--chip-green-bg); border-color: var(--chip-green-border); color: var(--chip-green-text); }
+      .metric-chip.purple { background: var(--chip-purple-bg); border-color: var(--chip-purple-border); color: var(--chip-purple-text); }
+      .metric-chip.amber { background: var(--chip-amber-bg); border-color: var(--chip-amber-border); color: var(--chip-amber-text); }
+      /* === SCENE 2: FILTERS === */
+      #scene-filters {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+      #sidebar {
+        position: absolute;
+        left: 2%;
+        top: 15%;
+        width: 260px;
+        background: rgba(15,15,35,0.9);
+        border-right: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 24px;
+      }
+      #sidebar .section-title {
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: var(--foreground);
+        letter-spacing: 0.02em;
+        margin-bottom: 8px;
+        opacity: 1;
+      }
+      #sidebar .section-subtitle {
+        color: var(--foreground);
+        font-size: 1.3rem;
+        margin-bottom: 16px;
+        opacity: 1;
+      }
+      #sidebar .stSelectbox, #sidebar .stSlider {
+        margin-bottom: 16px;
+      }
+      #sidebar .stSelectbox select, #sidebar .stSlider input {
+        width: 100%;
+        padding: 12px 16px;
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        color: var(--color-foreground);
+        font-family: var(--font-body);
+        font-size: 1rem;
+      }
+      #sidebar .stCheckbox {
+        margin-bottom: 16px;
+      }
+      #sidebar .stCheckbox label {
+        color: var(--color-foreground);
+        font-size: 1rem;
+      }
+      #game-count {
+        position: absolute;
+        right: 2%;
+        top: 15%;
+        color: var(--foreground);
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+      /* === SCENE 3: GAME CARDS === */
+      #scene-cards {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+      .game-card {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 22%;
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 12px;
+        padding: 24px;
+        margin: 8px 0;
+        cursor: pointer;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      }
+      .game-card img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        object-fit: cover;
+        max-height: 130px;
+      }
+      .game-card .name {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--foreground);
+        margin-bottom: 6px;
+      }
+      .game-card .genres {
+        font-size: 1.2rem;
+        color: var(--foreground);
+        margin-bottom: 8px;
+        font-weight: 500;
+      }
+      .game-card .price-badge {
+        display:inline-block; background:linear-gradient(135deg,var(--color-primary),var(--color-accent)); border-radius:8px; padding:6px 16px; font-weight:700; font-size:1rem; color:#fff;
+      }
+      .game-card .price-free {
+        background:linear-gradient(135deg,#065f46,#047857);
+      }
+      .game-card .rating-bar-wrap {
+        background:rgba(255,255,255,0.07); border-radius:4px; height:8px; overflow:hidden; margin:4px 0;
+      }
+      .game-card .rating-bar-fill {
+        height:100%; border-radius:4px;
+      }
+      .game-card .stat-chip {
+        display:inline-block; background:rgba(124,58,237,0.15); border:1px solid rgba(124,58,237,0.3); border-radius:20px; padding:4px 14px; font-size:1.1rem; color:var(--secondary); margin:2px 4px 2px 0;
+      }
+      .game-card .stat-chip-green { background:rgba(16,185,129,0.15); border-color:rgba(16,185,129,0.3); color:#6ee7b7; }
+      /* === SCENE 4: DNA RADAR === */
+      #scene-dna {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+      #dna-canvas {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 480px;
+        height: 480px;
+      }
+      .dna-axis {
+        stroke: var(--muted);
+        stroke-width: 1;
+        fill: none;
+      }
+      .dna-fill {
+        fill: rgba(96,165,250,0.2);
+        stroke: #60a5fa;
+        stroke-width: 2;
+      }
+      /* === SCENE 5: PCA MAP === */
+      #scene-pca {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+      #pca-canvas {
+        position: absolute;
+        left: 5%;
+        top: 10%;
+        width: 80%;
+        height: 70%;
+      }
+      .pca-dot {
+        cursor: pointer;
+      }
+      .pca-dot:hover {
+        r: 8;
+      }
+      /* === SCENE 6: RECOMMENDATIONS === */
+      #scene-recs {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+      .rec-card {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 30%;
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 12px;
+        padding: 24px;
+        margin: 8px 0;
+        text-align: center;
+        opacity: 1;
+      }
+      .rec-card .name {
+        font-weight: 700;
+        color: var(--foreground);
+        font-size: 1.5rem;
+        margin-bottom: 4px;
+        opacity: 1;
+      }
+      .rec-card .genres {
+        font-size: 1.4rem;
+        color: var(--foreground);
+        margin-bottom: 8px;
+        opacity: 1;
+      }
+      .rec-card .match-score {
+        font-size: 4rem;
+        font-weight: 900;
+        color: #34d399;
+        text-shadow: 0 0 16px rgba(52,211,153,0.5);
+        margin-top: 4px;
+        opacity: 1;
+      }
+      /* === SCENE 7: OUTRO === */
+      #scene-outro {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #outro-logo {
+        text-align: center;
+      }
+      #outro-logo h1 {
+        font-family: var(--font-display);
+        font-size: 4.5rem;
+        font-weight: 900;
+        color: #fff;
+        margin-bottom: 8px;
+        opacity: 1;
+      }
+      #outro-logo .subtitle {
+        color: var(--foreground);
+        font-size: 1.5rem;
+        font-weight: 500;
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Root composition wrapper -->
+    <div id="composition-root" data-composition-id="steam-discovery" data-width="1920" data-height="1080" data-resolution="landscape" data-duration="18">
+      <!-- Scene 1: Hero Hook (0.0 - 3.0s) -->
+      <div id="scene-hero" data-start="0" data-duration="3" class="clip">
+        <div id="hero-banner" data-start="0" data-duration="3" class="clip">
+          <h1 id="hero-title"><span class="word" data-word="0">Discover</span> <span class="word" data-word="1">Your</span> <span class="word" data-word="2">Next</span> <span class="word" data-word="3">Favorite</span> <span class="word" data-word="4">Game</span></h1>
+          <div class="subtitle" data-start="0.3" data-duration="2.7" class="clip">Explore 10,001 games · Smart recommendations · Deep analytics</div>
+          <div class="metric-chips" data-start="0.5" data-duration="2.5" class="clip">
+            <div id="chip-1" class="metric-chip purple" data-start="0.5" data-duration="2.5" class="clip">10,001 Games</div>
+            <div id="chip-2" class="metric-chip green" data-start="0.8" data-duration="2.2" class="clip">Avg 73% Rating</div>
+            <div id="chip-3" class="metric-chip amber" data-start="1.1" data-duration="1.9" class="clip">1,247 Free</div>
+            <div id="chip-4" class="metric-chip purple" data-start="1.4" data-duration="1.6" class="clip">Avg 482 min</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 2: Filters (3.0 - 6.0s) -->
+      <div id="scene-filters" data-start="3.0" data-duration="3.0" class="clip">
+        <div id="sidebar" data-start="3.0" data-duration="3.0" class="clip">
+          <div class="section-title" data-start="3.0" data-duration="3.0" class="clip">🎯 Genre</div>
+          <div class="section-subtitle" data-start="3.0" data-duration="3.0" class="clip">
+            <select id="genre-select" style="width:100%;padding:12px 16px;background:#1E1C35;border:1px solid #4C1D95;border-radius:8px;color:#E2E8F0;font-family:'Chakra Petch',sans-serif;" data-start="3.2" data-duration="2.8" class="clip">
+              <option>All</option>
+              <option>Action</option>
+              <option>Adventure</option>
+              <option>RPG</option>
+              <option>Strategy</option>
+              <option>Simulation</option>
+              <option>Indie</option>
+              <option>Sports</option>
+              <option>Racing</option>
+              <option>Horror</option>
+              <option>Puzzle</option>
+              <option>Casual</option>
+            </select>
+          </div>
+          <div class="section-title" data-start="3.3" data-duration="2.7" class="clip">🕹️ Player Style</div>
+          <div class="section-subtitle" data-start="3.3" data-duration="2.7" class="clip">
+            <select id="style-select" style="width:100%;padding:12px 16px;background:#1E1C35;border:1px solid #4C1D95;border-radius:8px;color:#E2E8F0;font-family:'Chakra Petch',sans-serif;" data-start="3.5" data-duration="2.5" class="clip">
+              <option>All</option>
+              <option>Casual</option>
+              <option>Hardcore</option>
+              <option>Competitive</option>
+              <option>Story Lover</option>
+            </select>
+          </div>
+          <div class="section-title" data-start="3.6" data-duration="2.4" class="clip">💰 Price Range (₹)</div>
+          <div class="section-subtitle" data-start="3.6" data-duration="2.4" class="clip">
+            <input id="price-slider" type="range" min="0" max="10000" value="0" step="100" style="width:100%;" data-start="3.8" data-duration="2.2" class="clip">
+          </div>
+          <div class="section-subtitle" data-start="4.0" data-duration="2.0" class="clip">
+            <label style="color:#E2E8F0;font-size:1rem;" data-layout-ignore="true">
+              <input id="f2p-checkbox" type="checkbox" data-start="4.2" data-duration="1.8" class="clip"> Free-to-Play Only
+            </label>
+          </div>
+          <div class="section-title" data-start="4.3" data-duration="1.7" class="clip">🔧 Options</div>
+        </div>
+        <div id="game-count" data-start="3.0" data-duration="3.0" class="clip">10,001 games</div>
+      </div>
+
+      <!-- Scene 3: Game Cards (6.0 - 9.5s) -->
+      <div id="scene-cards" data-start="6.0" data-duration="3.5" class="clip">
+        <div id="card-1" class="game-card" style="left:2%; top:15%; width:22%" data-start="6.0" data-duration="3.5" class="clip">
+          <div class="card-image" alt="Elden Ring"></div>
+          <div class="name">Elden Ring</div>
+          <div class="genres">Action; RPG; Multiplayer</div>
+          <span class="price-badge price-free">FREE</span>
+          <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width:97%;background:#34d399"></div></div>
+          <div style="margin-top:8px">
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">⏱ 1842 min</span>
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">👍 12,345</span>
+          </div>
+        </div>
+        <div id="card-2" class="game-card" style="left:26%; top:15%; width:22%" data-start="6.3" data-duration="3.2" class="clip">
+          <div class="card-image" alt="Hades"></div>
+          <div class="name">Hades</div>
+          <div class="genres">Action; Multiplayer</div>
+          <span class="price-badge">₹1,200</span>
+          <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width:89%;background:#34d399"></div></div>
+          <div style="margin-top:8px">
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">⏱ 520 min</span>
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">👍 8,912</span>
+          </div>
+        </div>
+        <div id="card-3" class="game-card" style="left:50%; top:15%; width:22%" data-start="6.6" data-duration="2.9" class="clip">
+          <div class="card-image" alt="Balatro"></div>
+          <div class="name">Balatro</div>
+          <div class="genres">Casino; Strategy</div>
+          <span class="price-badge">₹850</span>
+          <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width:94%;background:#34d399"></div></div>
+          <div style="margin-top:8px">
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">⏱ 310 min</span>
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">👍 6,789</span>
+          </div>
+        </div>
+        <div id="card-4" class="game-card" style="left:74%; top:15%; width:22%" data-start="6.9" data-duration="2.6" class="clip">
+          <div class="card-image" alt="Cyberpunk 2077"></div>
+          <div class="name">Cyberpunk 2077</div>
+          <div class="genres">Action; RPG</div>
+          <span class="price-badge">₹3,200</span>
+          <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width:87%;background:#34d399"></div></div>
+          <div style="margin-top:8px">
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">⏱ 720 min</span>
+            <span class="stat-chip stat-chip-green" data-layout-ignore="true">👍 9,123</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 4: Game DNA Radar (9.5 - 12.5s) -->
+      <div id="scene-dna" data-start="9.5" data-duration="3.0" class="clip">
+        <canvas id="dna-canvas" data-start="9.5" data-duration="3.0" class="clip"></canvas>
+        <div id="dna-label" style="position:absolute; left:5%; top:60%; color:#E2E8F0; font-family:'Chakra Petch',sans-serif; font-size:1.2rem" data-start="9.8" data-duration="2.7" class="clip">
+          Deep, time-sinking adventure • ₹3,279 • 97%
+        </div>
+      </div>
+
+      <!-- Scene 5: PCA Similarity Map (12.5 - 15.5s) -->
+      <div id="scene-pca" data-start="12.5" data-duration="3.0" class="clip">
+        <canvas id="pca-canvas" data-start="12.5" data-duration="3.0" class="clip"></canvas>
+      </div>
+
+      <!-- Scene 6: Recommendations (15.5 - 17.5s) - extended hold -->
+      <div id="scene-recs" data-start="15.5" data-duration="2.0" class="clip">
+        <div id="rec-1" class="rec-card" style="left:2%; top:15%" data-start="15.5" data-duration="2.0" class="clip">
+          <div class="name">Dark Souls III</div>
+          <div class="genres">Action; RPG</div>
+          <div class="match-score">94%</div>
+        </div>
+        <div id="rec-2" class="rec-card" style="left:34%; top:15%" data-start="15.7" data-duration="1.8" class="clip">
+          <div class="name">Sekiro</div>
+          <div class="genres">Action</div>
+          <div class="match-score">89%</div>
+        </div>
+        <div id="rec-3" class="rec-card" style="left:66%; top:15%" data-start="15.9" data-duration="1.6" class="clip">
+          <div class="name">Bloodborne</div>
+          <div class="genres">Action</div>
+          <div class="match-score">87%</div>
+        </div>
+      </div>
+
+      <!-- Scene 7: Outro (16.0 - 18.0s) - extended hold for readability -->
+      <div id="scene-outro" data-start="16.0" data-duration="2.0" class="clip">
+        <div id="outro-logo" data-start="16.0" data-duration="2.0" class="clip">
+          <h1 id="outro-title">Steam Discovery</h1>
+          <div class="subtitle" id="outro-subtitle">10,001 games. One dark neon dashboard.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Audio tracks - properly timed and relative paths -->
+    <audio id="music-track" src="assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3" data-start="0" data-duration="18" loop></audio>
+
+    <script>
+      // Register GSAP TextPlugin
+      gsap.registerPlugin(TextPlugin);
+
+      // Root timeline registration
+      window.__timelines = window.__timelines || {};
+      const rootTl = gsap.timeline({ paused: true });
+      window.__timelines["steam-discovery"] = rootTl;
+
+      // ===== SCENE 1: Hero Hook (0.0 - 3.0s) =====
+      // Scene starts visible at t=0 for first frame
+      rootTl.set("#scene-hero", { opacity: 1 }, 0);
+
+      // Hero banner fades in from slightly below
+      rootTl.fromTo("#hero-banner", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, ease: "power3.out" }, 0);
+
+      // Headline words type in word by word
+      const headlineWords = document.querySelectorAll("#hero-title .word");
+      headlineWords.forEach((word, i) => {
+        rootTl.fromTo(word, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0.3 + i * 0.25);
+      });
+
+      // Metric chips appear on beats
+      const chipBeats = [0.5, 0.8, 1.1, 1.4];
+      chipBeats.forEach((beat, i) => {
+        rootTl.fromTo(`.metric-chip:nth-child(${i+1})`, { opacity: 0, y: 20, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.7)" }, beat);
+      });
+
+      // ===== SCENE 2: Filters appear (3.0 - 6.0s) =====
+      rootTl.to("#scene-hero", { opacity: 0, duration: 0.4, ease: "power2.in" }, 3.0);
+      rootTl.fromTo("#scene-filters", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 3.2);
+
+      // Sidebar fades in
+      rootTl.fromTo("#sidebar", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" }, 3.3);
+
+      // Game count animates from 10001 to 2847
+      rootTl.to("#game-count", { text: "2,847 games", duration: 0.8, ease: "power2.out" }, 3.8);
+
+      // ===== SCENE 3: Game cards (6.0 - 9.5s) =====
+      rootTl.to("#scene-filters", { opacity: 0, duration: 0.4, ease: "power2.in" }, 6.0);
+      rootTl.fromTo("#scene-cards", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 6.2);
+
+      // 4 cards stagger in
+      rootTl.fromTo("#card-1", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 6.0);
+      rootTl.fromTo("#card-2", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 6.3);
+      rootTl.fromTo("#card-3", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 6.6);
+      rootTl.fromTo("#card-4", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 6.9);
+
+      // ===== SCENE 4: DNA Radar (9.5 - 12.5s) =====
+      rootTl.to("#scene-cards", { opacity: 0, duration: 0.4, ease: "power2.in" }, 9.5);
+      rootTl.fromTo("#scene-dna", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power3.out" }, 9.7);
+
+      // ===== SCENE 5: PCA Map (12.5 - 15.5s) =====
+      rootTl.to("#scene-dna", { opacity: 0, duration: 0.4, ease: "power2.in" }, 12.5);
+      rootTl.fromTo("#scene-pca", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power3.out" }, 12.7);
+
+      // ===== SCENE 6: Recommendations (15.5 - 18.0s) =====
+      rootTl.to("#scene-pca", { opacity: 0, duration: 0.4, ease: "power2.in" }, 15.5);
+      rootTl.fromTo("#scene-recs", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power3.out" }, 15.7);
+
+      // 3 rec cards slide in with longer hold
+      rootTl.fromTo("#rec-1", { opacity: 0, x: 50 }, { opacity: 1, x: 0, duration: 0.6, ease: "power3.out" }, 15.5);
+      rootTl.fromTo("#rec-2", { opacity: 0, x: 50 }, { opacity: 1, x: 0, duration: 0.6, ease: "power3.out" }, 15.7);
+      rootTl.fromTo("#rec-3", { opacity: 0, x: 50 }, { opacity: 1, x: 0, duration: 0.6, ease: "power3.out" }, 15.9);
+
+      // Match scores pulse
+      rootTl.to("#rec-1 .match-score", { scale: 1.15, duration: 0.3, yoyo: true, repeat: 1, ease: "power2.inOut" }, 16.2);
+      rootTl.to("#rec-2 .match-score", { scale: 1.15, duration: 0.3, yoyo: true, repeat: 1, ease: "power2.inOut" }, 16.4);
+      rootTl.to("#rec-3 .match-score", { scale: 1.15, duration: 0.3, yoyo: true, repeat: 1, ease: "power2.inOut" }, 16.6);
+
+      // ===== SCENE 7: Outro (16.0 - 18.0s) =====
+      rootTl.to("#scene-recs", { opacity: 0, duration: 0.4, ease: "power2.in" }, 16.0);
+      rootTl.fromTo("#scene-outro", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power3.out" }, 16.0);
+
+      // Logo and subtitle hold for visibility - extend to end
+      rootTl.fromTo("#outro-title", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 16.0);
+      rootTl.fromTo("#outro-subtitle", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 16.1);
+
+      // Start the timeline
+      rootTl.seek(0);
+    </script>
+  </body>
+</html>

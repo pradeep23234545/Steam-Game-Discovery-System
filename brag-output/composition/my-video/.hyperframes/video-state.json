@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "historyId": "7c544dfb-c8a3-4d45-8643-06847e34e6fa",
+  "currentRevision": "e107916f-dde1-40dc-a1f6-ea22fcca3f9f",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "07a7009f37f8b73667924381907c5e5cf71cda34e6f8f0e66483f7d7d5cea47e",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\07\\07a7009f37f8b73667924381907c5e5cf71cda34e6f8f0e66483f7d7d5cea47e"
+    },
+    "meta.json": {
+      "hash": "7e39b8e8278b5ff365d557aa22e808998b33666b0526f805a64c8cdee095db01",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\7e\\7e39b8e8278b5ff365d557aa22e808998b33666b0526f805a64c8cdee095db01"
+    },
+    "package.json": {
+      "hash": "58ce968351bc4244b2bfb3715b8cb8db1e1a024a8d69b3dbda2d5af9ad3d9a4f",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\58\\58ce968351bc4244b2bfb3715b8cb8db1e1a024a8d69b3dbda2d5af9ad3d9a4f"
+    },
+    "brag-output/composition/my-video/assets/fonts/chakra-petch.woff2": {
+      "hash": "09f9988a8f1bf4db58e9a675359bd5fb79958f3c8669fdfa40c4b75b6cfc1388",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\09\\09f9988a8f1bf4db58e9a675359bd5fb79958f3c8669fdfa40c4b75b6cfc1388"
+    },
+    "brag-output/composition/my-video/assets/fonts/russo-one.woff2": {
+      "hash": "3f6d2d3321635f638245a5174cc3704c1fe60a1487fe568de8ee69c839db0b5b",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\3f\\3f6d2d3321635f638245a5174cc3704c1fe60a1487fe568de8ee69c839db0b5b"
+    },
+    "brag-output/composition/my-video/assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3": {
+      "hash": "5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\58\\5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1"
+    },
+    "brag-output/composition/my-video/assets/fonts/chakra-petch.ttf": {
+      "hash": "a5466b946c7decc8021748dcde8b25b8a5325539a341ba9fb59307815b28da5d",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\a5\\a5466b946c7decc8021748dcde8b25b8a5325539a341ba9fb59307815b28da5d"
+    },
+    "brag-output/composition/my-video/assets/fonts/russo-one.ttf": {
+      "hash": "7a022de179a466ad9711d5f2848123c5cba6eedf22e51a8dc04ed6e5d64b205d",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\7a\\7a022de179a466ad9711d5f2848123c5cba6eedf22e51a8dc04ed6e5d64b205d"
+    },
+    "assets/fonts/chakra-petch.ttf": {
+      "hash": "a5466b946c7decc8021748dcde8b25b8a5325539a341ba9fb59307815b28da5d",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\a5\\a5466b946c7decc8021748dcde8b25b8a5325539a341ba9fb59307815b28da5d"
+    },
+    "assets/fonts/chakra-petch.woff2": {
+      "hash": "09f9988a8f1bf4db58e9a675359bd5fb79958f3c8669fdfa40c4b75b6cfc1388",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\09\\09f9988a8f1bf4db58e9a675359bd5fb79958f3c8669fdfa40c4b75b6cfc1388"
+    },
+    "assets/fonts/russo-one.ttf": {
+      "hash": "7a022de179a466ad9711d5f2848123c5cba6eedf22e51a8dc04ed6e5d64b205d",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\7a\\7a022de179a466ad9711d5f2848123c5cba6eedf22e51a8dc04ed6e5d64b205d"
+    },
+    "assets/fonts/russo-one.woff2": {
+      "hash": "3f6d2d3321635f638245a5174cc3704c1fe60a1487fe568de8ee69c839db0b5b",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\3f\\3f6d2d3321635f638245a5174cc3704c1fe60a1487fe568de8ee69c839db0b5b"
+    },
+    "assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3": {
+      "hash": "5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\58\\5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1"
+    },
+    "assets/sfx/casino/card-place-1.ogg": {
+      "hash": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\d8\\d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810"
+    },
+    "assets/sfx/casino/card-slide-1.ogg": {
+      "hash": "006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\00\\006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690"
+    },
+    "assets/sfx/impact/impactBell_heavy_000.ogg": {
+      "hash": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\94\\94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+    },
+    "assets/sfx/impact/impactGlass_light_001.ogg": {
+      "hash": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\05\\05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2"
+    },
+    "assets/sfx/impact/impactSoft_medium_001.ogg": {
+      "hash": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\76\\7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf"
+    },
+    "assets/sfx/interface/click_001.ogg": {
+      "hash": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\cc\\ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+    },
+    "assets/sfx/interface/drop_001.ogg": {
+      "hash": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\69\\692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af"
+    },
+    "assets/sfx/interface/select_008.ogg": {
+      "hash": "f703b6b1c62dae1c246a46d5c2442802588f68be2df4d17e0d65cf7e0dbfc826",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\f7\\f703b6b1c62dae1c246a46d5c2442802588f68be2df4d17e0d65cf7e0dbfc826"
+    },
+    "assets/sfx/interface/switch_001.ogg": {
+      "hash": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\3b\\3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa"
+    },
+    "assets/sfx/keyboard/keypress-001.wav": {
+      "hash": "7b873548c399b9aa0efbe63052fe1344c5317a9b23455b8be3523f47d434daf1",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\7b\\7b873548c399b9aa0efbe63052fe1344c5317a9b23455b8be3523f47d434daf1"
+    },
+    "assets/sfx/keyboard/keypress-002.wav": {
+      "hash": "f58f93430c1ad434feb341a89b89740ccad75e7a775d778d91b7f206e0acbe8e",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\f5\\f58f93430c1ad434feb341a89b89740ccad75e7a775d778d91b7f206e0acbe8e"
+    },
+    "assets/sfx/keyboard/keypress-003.wav": {
+      "hash": "d67cf9547d99fc65c815c4c68fa9181e0af71419761cbb1d1f0a10eb8491a8d2",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\d6\\d67cf9547d99fc65c815c4c68fa9181e0af71419761cbb1d1f0a10eb8491a8d2"
+    },
+    "assets/sfx/keyboard/keypress-004.wav": {
+      "hash": "29e1aea1fb841a0663ce75e9d83e675ddc7ae5cef00c623bdda65a72604fde7e",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\29\\29e1aea1fb841a0663ce75e9d83e675ddc7ae5cef00c623bdda65a72604fde7e"
+    },
+    "assets/sfx/keyboard/keypress-005.wav": {
+      "hash": "619eb7e26571657b76fc9e1e3d99e85c3fc2259fa91c4c45f57384a85774ac24",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\61\\619eb7e26571657b76fc9e1e3d99e85c3fc2259fa91c4c45f57384a85774ac24"
+    },
+    "assets/sfx/ui/rollover1.ogg": {
+      "hash": "4eb47e2e1540c44847b47a89825e21335c820a4e54cacf8c4c1eb5100e36af42",
+      "content": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\4e\\4eb47e2e1540c44847b47a89825e21335c820a4e54cacf8c4c1eb5100e36af42"
+    }
+  },
+  "revisions": {
+    "9815879f-9167-4e3f-afa5-7a0728c1ef2c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796372092672,
+      "endedAt": 1796372092677,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\d1\\d107519a825769aaf5c96d75388f3f62a43c3c61528cff46a3a784612f3563bf",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\03\\036f8be76f27c451ea4faa614f6ee6ddb714c7a3fc52035de54bb5fa0cc30517"
+        }
+      }
+    },
+    "7f8160d4-a070-40a6-844b-42bdb5de2963": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796372193072,
+      "endedAt": 1796372193076,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\03\\036f8be76f27c451ea4faa614f6ee6ddb714c7a3fc52035de54bb5fa0cc30517",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\cf\\cf849067b116d5439af9f49a9353119fcb8cbc29839b3c0256f87540e4aae89a"
+        }
+      }
+    },
+    "39de4c57-e08e-42cd-96ea-6de952d24a5b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796372294181,
+      "endedAt": 1796372294185,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\cf\\cf849067b116d5439af9f49a9353119fcb8cbc29839b3c0256f87540e4aae89a",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\0f\\0fa315e368ac43effc7f434c1642fa26fbb93a42a8fed555b199e4dc00f92b9c"
+        }
+      }
+    },
+    "65a422f5-db3c-4f00-922a-92c86e5565aa": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796373056457,
+      "endedAt": 1796373056462,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\0f\\0fa315e368ac43effc7f434c1642fa26fbb93a42a8fed555b199e4dc00f92b9c",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\2d\\2dbd9b8cd4bd621a98bde933aeb0087323ddc7a7f2ee660e7b774dce270dbf75"
+        }
+      }
+    },
+    "acc2b5af-082a-4761-87fb-48b41e77115f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796375661103,
+      "endedAt": 1796375661107,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\2d\\2dbd9b8cd4bd621a98bde933aeb0087323ddc7a7f2ee660e7b774dce270dbf75",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\45\\4581fc8789a65fda3a49a145cad9ed7bc559b44471e9f5c885c5e18bfb5fbfdc"
+        }
+      }
+    },
+    "599ed477-6c73-4d5b-9bf2-275edccbd2bd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796375941592,
+      "endedAt": 1796375941595,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\45\\4581fc8789a65fda3a49a145cad9ed7bc559b44471e9f5c885c5e18bfb5fbfdc",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\cb\\cb24a734bde9c53021e14ca47e905454ffcf608165e2ca1a4c0d6dbde7a04e5f"
+        }
+      }
+    },
+    "062ba0ce-4208-4f1b-877b-2e2a7f274937": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796477900653,
+      "endedAt": 1796477900657,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\cb\\cb24a734bde9c53021e14ca47e905454ffcf608165e2ca1a4c0d6dbde7a04e5f",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\69\\692dc2b7c5a0e8f9986a525786cfafebbf5e1bace9dc216901bea84b2ae0139d"
+        }
+      }
+    },
+    "85cfc1e7-fe7f-4cf6-922b-c416e0c3b42a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796478121910,
+      "endedAt": 1796478121916,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\69\\692dc2b7c5a0e8f9986a525786cfafebbf5e1bace9dc216901bea84b2ae0139d",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\aa\\aa1a60a9aa5095770567d2da0f69817b389d27e4eb3daf50c6617141d9ff2d50"
+        }
+      }
+    },
+    "c94d108d-308c-4af7-9e6d-ce6b6648a4cb": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796478331271,
+      "endedAt": 1796478331276,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\aa\\aa1a60a9aa5095770567d2da0f69817b389d27e4eb3daf50c6617141d9ff2d50",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\71\\71ca1852020e3d32fada164ac4ca2a838508b2eac268014584ebf000ae87ec7c"
+        }
+      }
+    },
+    "753c8f5e-01c9-4975-bde8-228c10dff4d5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796478599518,
+      "endedAt": 1796478599524,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\71\\71ca1852020e3d32fada164ac4ca2a838508b2eac268014584ebf000ae87ec7c",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\c7\\c7cfe8ac84531f1b985b6e0a19e181cee68c42c858b2456586d06c054d56b213"
+        }
+      }
+    },
+    "179dafaa-c2cc-4834-827a-01bf56eb21cc": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796479217606,
+      "endedAt": 1796479217633,
+      "files": {
+        "brag-output/composition/my-video/assets/fonts/chakra-petch.woff2": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\09\\09f9988a8f1bf4db58e9a675359bd5fb79958f3c8669fdfa40c4b75b6cfc1388"
+        },
+        "brag-output/composition/my-video/assets/fonts/russo-one.woff2": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\3f\\3f6d2d3321635f638245a5174cc3704c1fe60a1487fe568de8ee69c839db0b5b"
+        },
+        "brag-output/composition/my-video/assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\58\\5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1"
+        },
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\c7\\c7cfe8ac84531f1b985b6e0a19e181cee68c42c858b2456586d06c054d56b213",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\95\\9589a7c7c6339e8070144936df4f9413dd446a8af39c7d29dc268f62eb79f589"
+        }
+      }
+    },
+    "946845c9-4d67-4847-b70f-f41320a454fb": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796479499971,
+      "endedAt": 1796479500011,
+      "files": {
+        "brag-output/composition/my-video/assets/fonts/chakra-petch.ttf": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\a5\\a5466b946c7decc8021748dcde8b25b8a5325539a341ba9fb59307815b28da5d"
+        },
+        "brag-output/composition/my-video/assets/fonts/russo-one.ttf": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\7a\\7a022de179a466ad9711d5f2848123c5cba6eedf22e51a8dc04ed6e5d64b205d"
+        },
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\95\\9589a7c7c6339e8070144936df4f9413dd446a8af39c7d29dc268f62eb79f589",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\c1\\c101c88e995511e7ba6238da7b07ab44dcc1e0b2b81acd0dc1da66421f0408ac"
+        }
+      }
+    },
+    "53085c40-7940-41f4-8b8e-7918b68f5959": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796480341218,
+      "endedAt": 1796480341670,
+      "files": {
+        "assets/fonts/chakra-petch.ttf": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\a5\\a5466b946c7decc8021748dcde8b25b8a5325539a341ba9fb59307815b28da5d"
+        },
+        "assets/fonts/chakra-petch.woff2": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\09\\09f9988a8f1bf4db58e9a675359bd5fb79958f3c8669fdfa40c4b75b6cfc1388"
+        },
+        "assets/fonts/russo-one.ttf": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\7a\\7a022de179a466ad9711d5f2848123c5cba6eedf22e51a8dc04ed6e5d64b205d"
+        },
+        "assets/fonts/russo-one.woff2": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\3f\\3f6d2d3321635f638245a5174cc3704c1fe60a1487fe568de8ee69c839db0b5b"
+        },
+        "assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\58\\5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1"
+        },
+        "assets/sfx/casino/card-place-1.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\d8\\d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810"
+        },
+        "assets/sfx/casino/card-slide-1.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\00\\006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690"
+        },
+        "assets/sfx/impact/impactBell_heavy_000.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\94\\94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+        },
+        "assets/sfx/impact/impactGlass_light_001.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\05\\05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2"
+        },
+        "assets/sfx/impact/impactSoft_medium_001.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\76\\7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf"
+        },
+        "assets/sfx/interface/click_001.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\cc\\ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+        },
+        "assets/sfx/interface/drop_001.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\69\\692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af"
+        },
+        "assets/sfx/interface/select_008.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\f7\\f703b6b1c62dae1c246a46d5c2442802588f68be2df4d17e0d65cf7e0dbfc826"
+        },
+        "assets/sfx/interface/switch_001.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\3b\\3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa"
+        },
+        "assets/sfx/keyboard/keypress-001.wav": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\7b\\7b873548c399b9aa0efbe63052fe1344c5317a9b23455b8be3523f47d434daf1"
+        },
+        "assets/sfx/keyboard/keypress-002.wav": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\f5\\f58f93430c1ad434feb341a89b89740ccad75e7a775d778d91b7f206e0acbe8e"
+        },
+        "assets/sfx/keyboard/keypress-003.wav": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\d6\\d67cf9547d99fc65c815c4c68fa9181e0af71419761cbb1d1f0a10eb8491a8d2"
+        },
+        "assets/sfx/keyboard/keypress-004.wav": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\29\\29e1aea1fb841a0663ce75e9d83e675ddc7ae5cef00c623bdda65a72604fde7e"
+        },
+        "assets/sfx/keyboard/keypress-005.wav": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\61\\619eb7e26571657b76fc9e1e3d99e85c3fc2259fa91c4c45f57384a85774ac24"
+        },
+        "assets/sfx/ui/rollover1.ogg": {
+          "before": null,
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\4e\\4eb47e2e1540c44847b47a89825e21335c820a4e54cacf8c4c1eb5100e36af42"
+        }
+      }
+    },
+    "9c6f048e-e6f1-4661-b1bf-81eca38daf5d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796480575915,
+      "endedAt": 1796480575921,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\c1\\c101c88e995511e7ba6238da7b07ab44dcc1e0b2b81acd0dc1da66421f0408ac",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\f6\\f68e67a154efd11981f460347e09bfbc22e93d9ae40965c53f2c6b3347b6c420"
+        }
+      }
+    },
+    "bceb7183-a57b-4814-ab02-1d2a7ec34a08": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796480704932,
+      "endedAt": 1796480704938,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\f6\\f68e67a154efd11981f460347e09bfbc22e93d9ae40965c53f2c6b3347b6c420",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\33\\33c600199059a623c7f4b056b5abac43695025a3f2f9db41c5d2747fb65928ca"
+        }
+      }
+    },
+    "a57d95a8-5e7c-4322-a9f6-747308b28533": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796480831679,
+      "endedAt": 1796480831683,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\33\\33c600199059a623c7f4b056b5abac43695025a3f2f9db41c5d2747fb65928ca",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\fc\\fc6eaffb19676f44b27b574a3327c7e32fca77300c5cf4eabd20c9ea009a5a5f"
+        }
+      }
+    },
+    "e107916f-dde1-40dc-a1f6-ea22fcca3f9f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796480911396,
+      "endedAt": 1796480911400,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\fc\\fc6eaffb19676f44b27b574a3327c7e32fca77300c5cf4eabd20c9ea009a5a5f",
+          "after": "C:\\Users\\Pradeep Yedage\\.cache\\hyperframes\\history\\7c544dfb-c8a3-4d45-8643-06847e34e6fa\\blobs\\07\\07a7009f37f8b73667924381907c5e5cf71cda34e6f8f0e66483f7d7d5cea47e"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "a57d95a8-5e7c-4322-a9f6-747308b28533",
+      "id": "732cc94e-a85f-4512-be9d-9816d56d99c8"
+    },
+    "revisions": {
+      "9815879f-9167-4e3f-afa5-7a0728c1ef2c": [
+        {
+          "id": "6e52933f-8aae-4ebc-9e13-aecc1dbdaebf",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796372093662,
+          "contentHash": "707dc0226fef24cac230561b81baedfee3b89e87db4cbdd5d926fd84ae7fdaf0",
+          "revision": "9815879f-9167-4e3f-afa5-7a0728c1ef2c",
+          "inputFingerprint": "223333c88a12704cbcec3f17234baf4ca3b6fea853d1272cfbb07fbbeb755c02",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "2ae92287-944b-47cf-950a-2d76783a2a87"
+        }
+      ],
+      "7f8160d4-a070-40a6-844b-42bdb5de2963": [
+        {
+          "id": "bce59349-4f1c-4907-ac1a-3619f2d8702c",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796372193916,
+          "contentHash": "adb6e2e547901c7fcad8c92fa00cc9e128118edce2bd4262f6c0449c31280e6d",
+          "revision": "7f8160d4-a070-40a6-844b-42bdb5de2963",
+          "inputFingerprint": "5523eaaa15a8b63a93baa4b80a7c3718485f0033bfa7cdfb68010d020634fc77",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "2ae92287-944b-47cf-950a-2d76783a2a87"
+        }
+      ],
+      "39de4c57-e08e-42cd-96ea-6de952d24a5b": [
+        {
+          "id": "5b452701-113c-4515-8b34-741c3e3bc889",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796372294334,
+          "contentHash": "ec88c5a1a40fa428fa79987aff9915d0748094cb9f916e0c0ff585884f2964e1",
+          "revision": "39de4c57-e08e-42cd-96ea-6de952d24a5b",
+          "inputFingerprint": "b78fd109cf33b53fb9bef67c8b00c2477afbce155531c02b1a0375bfde1f51f2",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "2ae92287-944b-47cf-950a-2d76783a2a87"
+        },
+        {
+          "id": "3ca5142b-a004-4ed8-869c-acb8ef0aa6a8",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796372357715,
+          "contentHash": "ec88c5a1a40fa428fa79987aff9915d0748094cb9f916e0c0ff585884f2964e1",
+          "revision": "39de4c57-e08e-42cd-96ea-6de952d24a5b",
+          "inputFingerprint": "b78fd109cf33b53fb9bef67c8b00c2477afbce155531c02b1a0375bfde1f51f2",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "2ae92287-944b-47cf-950a-2d76783a2a87"
+        }
+      ],
+      "acc2b5af-082a-4761-87fb-48b41e77115f": [
+        {
+          "id": "b3d4fa76-4f06-4aa5-a200-7da07844a802",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\b3d4fa76-4f06-4aa5-a200-7da07844a802.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796375661215,
+          "contentHash": "06facfbe917858279171d3c9fa139b57ad56b2dbcdc33143fe19e683dd223ccb",
+          "revision": "acc2b5af-082a-4761-87fb-48b41e77115f",
+          "inputFingerprint": "960b6078d07f9e9882f850ceb5cbfd65d88e90a939ef13c21dc8ed057218f266",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "599ed477-6c73-4d5b-9bf2-275edccbd2bd": [
+        {
+          "id": "cc2c1985-4b50-4b49-a6eb-8578dd44612c",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\cc2c1985-4b50-4b49-a6eb-8578dd44612c.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796375941702,
+          "contentHash": "18517ae8f5b8ba0f5a9b11536ee573e09e8dfdc24e7f27ca50f939470dda86b4",
+          "revision": "599ed477-6c73-4d5b-9bf2-275edccbd2bd",
+          "inputFingerprint": "fddf12271b957b6aa3c915a7b4d374f44ec5caf592a682a18ef084fa8ebf25d8",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "id": "418b7173-df38-4d8d-b392-29b3a50ad546",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\418b7173-df38-4d8d-b392-29b3a50ad546.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796477746010,
+          "contentHash": "18517ae8f5b8ba0f5a9b11536ee573e09e8dfdc24e7f27ca50f939470dda86b4",
+          "revision": "599ed477-6c73-4d5b-9bf2-275edccbd2bd",
+          "inputFingerprint": "fddf12271b957b6aa3c915a7b4d374f44ec5caf592a682a18ef084fa8ebf25d8",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "062ba0ce-4208-4f1b-877b-2e2a7f274937": [
+        {
+          "id": "acc0ced2-334a-458f-9eff-f8feb8a35d2d",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\acc0ced2-334a-458f-9eff-f8feb8a35d2d.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": true,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796477900826,
+          "contentHash": "e674c94805fda0c63dfcb50219e801e529ef7d1c671e7195d7e0cd188a3cd6e3",
+          "revision": "062ba0ce-4208-4f1b-877b-2e2a7f274937",
+          "inputFingerprint": "5282760b16dace4d5c2332971255509d66a1e89528a3abb1dbba479fc7bc22d8",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "85cfc1e7-fe7f-4cf6-922b-c416e0c3b42a": [
+        {
+          "id": "76d831b7-7c80-41b9-90d8-1364fc45ae4b",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\76d831b7-7c80-41b9-90d8-1364fc45ae4b.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796478130902,
+          "contentHash": "592c068626cc98300d8305ca8532ca8627b0bd69ccc378285631091f1dbedf3d",
+          "revision": "85cfc1e7-fe7f-4cf6-922b-c416e0c3b42a",
+          "inputFingerprint": "eca1474531065cb1faaf7ded539ea61797dff9f0634a77d5a96bff9c5d9d9747",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "c94d108d-308c-4af7-9e6d-ce6b6648a4cb": [
+        {
+          "id": "2db2bc4b-b6f9-4803-928b-8b4b3253ff62",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\2db2bc4b-b6f9-4803-928b-8b4b3253ff62.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796478338858,
+          "contentHash": "dd62482fb39b9efa953c0f0528b65d998307c96d4032ab53930fafb06297ae5c",
+          "revision": "c94d108d-308c-4af7-9e6d-ce6b6648a4cb",
+          "inputFingerprint": "839150102431543c0dd8e70cfb15e44582df895bf229d8e727d8e4587ef84335",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "753c8f5e-01c9-4975-bde8-228c10dff4d5": [
+        {
+          "id": "41f1f2d7-bc6c-449f-9b6a-02e08f670c95",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\41f1f2d7-bc6c-449f-9b6a-02e08f670c95.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796478609774,
+          "contentHash": "a8163596043757d9efe7713b286f809bff1060b9bb0230f43096cc2c04e50dd2",
+          "revision": "753c8f5e-01c9-4975-bde8-228c10dff4d5",
+          "inputFingerprint": "6aa8fdc29bae9c29f35892c20382932d3e304ede4f2f09a6b073c559a7cee482",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "179dafaa-c2cc-4834-827a-01bf56eb21cc": [
+        {
+          "id": "06c149b9-956b-4a0e-ba7d-1ef95e76dbb5",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\06c149b9-956b-4a0e-ba7d-1ef95e76dbb5.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796479231095,
+          "contentHash": "908e14ad00fba581fc5303e90f2613913417a2c2f723ab92943b65af80658dcc",
+          "revision": "179dafaa-c2cc-4834-827a-01bf56eb21cc",
+          "inputFingerprint": "daef93081c5d836655904bb5077c5cb62f6d0e8dd1470d95bb316a7fbe3abde2",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "946845c9-4d67-4847-b70f-f41320a454fb": [
+        {
+          "id": "ea216226-a437-4f0d-bbe1-6ec4c6835ef8",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\ea216226-a437-4f0d-bbe1-6ec4c6835ef8.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796479507087,
+          "contentHash": "a3b12f77a6389d0db1003041210a2a9487640e228a87ab4a7fa22bbdfc076bd8",
+          "revision": "946845c9-4d67-4847-b70f-f41320a454fb",
+          "inputFingerprint": "cda8835d8ffa8e678e9e3a5549ffe27b3a8545eec2feb0207a4fbcded0a44905",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "id": "2ebdd9b4-dba9-4798-b57d-06405a4471f4",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\2ebdd9b4-dba9-4798-b57d-06405a4471f4.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796479641299,
+          "contentHash": "68d6b6531dd1daaefa3d3ef3c38165d5b7532ad141be8a7a4800d77e89c9018c",
+          "revision": "946845c9-4d67-4847-b70f-f41320a454fb",
+          "inputFingerprint": "cda8835d8ffa8e678e9e3a5549ffe27b3a8545eec2feb0207a4fbcded0a44905",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "53085c40-7940-41f4-8b8e-7918b68f5959": [
+        {
+          "id": "d0393399-58af-4c9e-8f0a-75da7aeed501",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\d0393399-58af-4c9e-8f0a-75da7aeed501.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796480358119,
+          "contentHash": "9e98cfc8800a77017e3fa31cec8d8564ab80b13e190669f61a6d31b91bbcea44",
+          "revision": "53085c40-7940-41f4-8b8e-7918b68f5959",
+          "inputFingerprint": "029dac9c15637726fb9ef54842443295f23ed7faebf628d3bcaf9d01a3b13d34",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "9c6f048e-e6f1-4661-b1bf-81eca38daf5d": [
+        {
+          "id": "b98b5620-de80-456f-a74f-4c24002bc698",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\b98b5620-de80-456f-a74f-4c24002bc698.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796480583262,
+          "contentHash": "e1f75da2f126cfc86acbb7bd764dfee0f915f0e73fb0d7830229868e2d456d5c",
+          "revision": "9c6f048e-e6f1-4661-b1bf-81eca38daf5d",
+          "inputFingerprint": "edf3cd84990a4cab23b0d080c0086fdd67d5e510263f77b3499c924bd0551e99",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "bceb7183-a57b-4814-ab02-1d2a7ec34a08": [
+        {
+          "id": "4cb7317d-818f-4678-a521-9dcbf18e0763",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\4cb7317d-818f-4678-a521-9dcbf18e0763.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796480712807,
+          "contentHash": "8f8302192e41f1dea1a53673ffafb8189f5107e13c7670aec390c2e157cb1a5e",
+          "revision": "bceb7183-a57b-4814-ab02-1d2a7ec34a08",
+          "inputFingerprint": "64827d4cd59b40c344a7adbb35fff32bb52f3bdecd05e1f734b69c3bf569348e",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "a57d95a8-5e7c-4322-a9f6-747308b28533": [
+        {
+          "id": "732cc94e-a85f-4512-be9d-9816d56d99c8",
+          "scope": "project",
+          "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\732cc94e-a85f-4512-be9d-9816d56d99c8.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796480839231,
+          "contentHash": "7366ba22da1ca00a348d14d03c729d8445e251f5ac0368c235dce5d046602b9c",
+          "revision": "a57d95a8-5e7c-4322-a9f6-747308b28533",
+          "inputFingerprint": "760149e52ae6af086418ff9e1a4628382afeed3d3516a314628670287063a1cc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "e979b3b4-d9e1-4834-b1f2-fc08e49edb5d",
+        "scope": "project",
+        "report": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\checks\\e979b3b4-d9e1-4834-b1f2-fc08e49edb5d.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": true,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796371971336,
+        "contentHash": "11c62c036f2653cc3bfd80f4270b701daf109036ddf112d9213e2f1e0a2df6b5",
+        "revision": null,
+        "inputFingerprint": "0b9011ea58314229c36558e2cb1b70b49ea78524692e68b68a7d20a55f0d4db0",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "65a422f5-db3c-4f00-922a-92c86e5565aa",
+      "id": "c46355cf-a022-489e-b429-c639a23d406c-3"
+    },
+    "revisions": {
+      "65a422f5-db3c-4f00-922a-92c86e5565aa": [
+        {
+          "scope": "full",
+          "id": "c46355cf-a022-489e-b429-c639a23d406c-0",
+          "image": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\snapshots\\e16e89ac-4ed5-4640-b39d-3ccec6922831\\frame-00-at-0.5s.png",
+          "time": 0.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Russo One (400 normal), Chakra Petch (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796373208062,
+          "contentHash": "0f919687ec4cc34670b2c0e7c0dfe85748582612a9b1d953662fad9fcb3f8cb6",
+          "revision": "65a422f5-db3c-4f00-922a-92c86e5565aa",
+          "inputFingerprint": "ffbe93b9207fe2863d99ffeea0201aebd2743a0fa9470aa1365e2d28b9fb0dcf",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c46355cf-a022-489e-b429-c639a23d406c-1",
+          "image": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\snapshots\\e16e89ac-4ed5-4640-b39d-3ccec6922831\\frame-01-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Russo One (400 normal), Chakra Petch (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796373208062,
+          "contentHash": "0f919687ec4cc34670b2c0e7c0dfe85748582612a9b1d953662fad9fcb3f8cb6",
+          "revision": "65a422f5-db3c-4f00-922a-92c86e5565aa",
+          "inputFingerprint": "ffbe93b9207fe2863d99ffeea0201aebd2743a0fa9470aa1365e2d28b9fb0dcf",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c46355cf-a022-489e-b429-c639a23d406c-2",
+          "image": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\snapshots\\e16e89ac-4ed5-4640-b39d-3ccec6922831\\frame-02-at-17s.png",
+          "time": 17,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Russo One (400 normal), Chakra Petch (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796373208062,
+          "contentHash": "0f919687ec4cc34670b2c0e7c0dfe85748582612a9b1d953662fad9fcb3f8cb6",
+          "revision": "65a422f5-db3c-4f00-922a-92c86e5565aa",
+          "inputFingerprint": "ffbe93b9207fe2863d99ffeea0201aebd2743a0fa9470aa1365e2d28b9fb0dcf",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c46355cf-a022-489e-b429-c639a23d406c-3",
+          "image": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\.hyperframes\\artifacts\\snapshots\\e16e89ac-4ed5-4640-b39d-3ccec6922831\\frame-03-at-17.75s.png",
+          "time": 17.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Russo One (400 normal), Chakra Petch (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796373208063,
+          "contentHash": "0f919687ec4cc34670b2c0e7c0dfe85748582612a9b1d953662fad9fcb3f8cb6",
+          "revision": "65a422f5-db3c-4f00-922a-92c86e5565aa",
+          "inputFingerprint": "ffbe93b9207fe2863d99ffeea0201aebd2743a0fa9470aa1365e2d28b9fb0dcf",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "2ae92287-944b-47cf-950a-2d76783a2a87",
+      "completedAt": 1796373090242,
+      "output": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\renders\\my-video_2026-12-04_14-00-51.mp4",
+      "status": "completed",
+      "revision": "65a422f5-db3c-4f00-922a-92c86e5565aa"
+    },
+    "retainedRevisions": [
+      "65a422f5-db3c-4f00-922a-92c86e5565aa"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

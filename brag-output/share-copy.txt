@@ -1,0 +1,1 @@
+Built a Steam game discovery dashboard with PCA similarity maps, Game DNA radar charts, and smart recommendations. 10,001 games. One dark neon interface.

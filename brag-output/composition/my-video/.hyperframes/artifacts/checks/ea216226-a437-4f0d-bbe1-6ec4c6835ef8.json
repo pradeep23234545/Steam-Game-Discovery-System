@@ -1,0 +1,1108 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 30,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"subtitle\" data-start=\"0.3\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"metric-chips\" data-start=\"0.5\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-title\" data-start=\"3.0\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-subtitle\" data-start=\"3.0\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-title\" data-start=\"3.3\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-subtitle\" data-start=\"3.3\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-title\" data-start=\"3.6\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-subtitle\" data-start=\"3.6\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-subtitle\" data-start=\"4.0\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"section-title\" data-start=\"4.3\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 38 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"chip-1\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#chip-1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"chip-2\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#chip-2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"chip-3\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#chip-3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"chip-4\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#chip-4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"card-1\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#card-1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"card-2\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#card-2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"card-3\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#card-3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"card-4\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#card-4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"rec-1\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#rec-1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"rec-2\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#rec-2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"rec-3\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#rec-3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene-hero\"> is a timeline element that contains nested <div id=\"hero-banner\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-hero",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene-hero\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene-filters\"> is a timeline element that contains nested <div id=\"sidebar\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-filters",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene-filters\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene-cards\"> is a timeline element that contains nested <div id=\"card-1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-cards",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene-cards\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene-dna\"> is a timeline element that contains nested <canvas id=\"dna-canvas\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-dna",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene-dna\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene-pca\"> is a timeline element that contains nested <canvas id=\"pca-canvas\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-pca",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene-pca\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene-recs\"> is a timeline element that contains nested <div id=\"rec-1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-recs",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene-recs\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene-outro\"> is a timeline element that contains nested <div id=\"outro-logo\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-outro",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene-outro\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "audio_src_not_found",
+        "severity": "error",
+        "message": "<audio> element references file(s) not found in the project: assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3. The rendered video will be silent.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add the file \"assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3\" to the project directory, or update the src attribute to point to an existing file."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 7,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:65510/assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/fonts/chakra-petch.ttf",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:65510/assets/fonts/chakra-petch.ttf"
+      },
+      {
+        "code": "request_failed",
+        "severity": "error",
+        "message": "Failed to load assets/fonts/chakra-petch.ttf: net::ERR_ABORTED",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:65510/assets/fonts/chakra-petch.ttf"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/fonts/russo-one.ttf",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:65510/assets/fonts/russo-one.ttf"
+      },
+      {
+        "code": "request_failed",
+        "severity": "error",
+        "message": "Failed to load assets/fonts/russo-one.ttf: net::ERR_ABORTED",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:65510/assets/fonts/russo-one.ttf"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:65510/assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:65510/assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "1 media element(s) failed to load (music-track), so their slot vs. source fit was not checked. A longer --timeout will not help: check that the source exists and plays in Chrome.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "steam-discovery",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-resolution": "landscape",
+          "data-duration": "18",
+          "data-start": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 18,
+    "samples": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1,
+      5,
+      9,
+      13,
+      17
+    ],
+    "checked": 33,
+    "passed": 33
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 30 text elements stay under it for 0.5 s or more, the smallest \"Avg 73% Rating\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Avg 73% Rating",
+        "selector": "#chip-2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 330.33,
+          "y": 271.02,
+          "width": 103.51,
+          "height": 16.19
+        },
+        "time": 0.875,
+        "times": [
+          0.375,
+          0.625,
+          0.875,
+          1.25,
+          1.5,
+          3.375,
+          3.5,
+          3.5,
+          3.625,
+          4,
+          4.375,
+          6.375,
+          6.375,
+          6.375,
+          6.5,
+          6.5,
+          6.5,
+          6.75,
+          6.75,
+          6.75,
+          7,
+          7,
+          7,
+          9.875,
+          15.875,
+          15.875,
+          16,
+          16,
+          16.25,
+          16.25
+        ],
+        "fontPx": 14.47,
+        "floorPx": 28,
+        "seconds": 2.125,
+        "elements": [
+          {
+            "selector": "#chip-2",
+            "text": "Avg 73% Rating",
+            "fontPx": 14.47,
+            "time": 0.875,
+            "seconds": 2.125
+          },
+          {
+            "selector": "#chip-1",
+            "text": "10,001 Games",
+            "fontPx": 14.75,
+            "time": 0.625,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#chip-4",
+            "text": "Avg 482 min",
+            "fontPx": 14.75,
+            "time": 1.5,
+            "seconds": 1.5
+          },
+          {
+            "selector": "#chip-3",
+            "text": "1,247 Free",
+            "fontPx": 14.97,
+            "time": 1.25,
+            "seconds": 1.75
+          },
+          {
+            "selector": "[data-start=\"4.0\"] > label:nth-of-type(1)",
+            "text": "Free-to-Play Only",
+            "fontPx": 16,
+            "time": 4,
+            "seconds": 2
+          },
+          {
+            "selector": "span.price-badge.price-free",
+            "text": "FREE",
+            "fontPx": 16,
+            "time": 6.375,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#card-2 > span:nth-of-type(1)",
+            "text": "₹1,200",
+            "fontPx": 16,
+            "time": 6.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#card-3 > span:nth-of-type(1)",
+            "text": "₹850",
+            "fontPx": 16,
+            "time": 6.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#card-4 > span:nth-of-type(1)",
+            "text": "₹3,200",
+            "fontPx": 16,
+            "time": 7,
+            "seconds": 2.5
+          },
+          {
+            "selector": "[data-start=\"0.3\"]",
+            "text": "Explore 10,001 games · Smart recommendations · Deep analytics",
+            "fontPx": 17.6,
+            "time": 0.375,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#card-1 > div:nth-of-type(2)",
+            "text": "Elden Ring",
+            "fontPx": 17.6,
+            "time": 6.375,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#card-2 > div:nth-of-type(2)",
+            "text": "Hades",
+            "fontPx": 17.6,
+            "time": 6.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#card-3 > div:nth-of-type(2)",
+            "text": "Balatro",
+            "fontPx": 17.6,
+            "time": 6.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#card-4 > div:nth-of-type(2)",
+            "text": "Cyberpunk 2077",
+            "fontPx": 17.6,
+            "time": 7,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#game-count",
+            "text": "10,001 games",
+            "fontPx": 19.2,
+            "time": 3.375,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#card-1 > div:nth-of-type(3)",
+            "text": "Action; RPG; Multiplayer",
+            "fontPx": 19.2,
+            "time": 6.375,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#card-2 > div:nth-of-type(3)",
+            "text": "Action; Multiplayer",
+            "fontPx": 19.2,
+            "time": 6.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#card-3 > div:nth-of-type(3)",
+            "text": "Casino; Strategy",
+            "fontPx": 19.2,
+            "time": 6.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#card-4 > div:nth-of-type(3)",
+            "text": "Action; RPG",
+            "fontPx": 19.2,
+            "time": 7,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#dna-label",
+            "text": "Deep, time-sinking adventure • ₹3,279 • 97%",
+            "fontPx": 19.2,
+            "time": 9.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#rec-1 > div:nth-of-type(1)",
+            "text": "Dark Souls III",
+            "fontPx": 19.2,
+            "time": 15.875,
+            "seconds": 2
+          },
+          {
+            "selector": "#rec-1 > div:nth-of-type(2)",
+            "text": "Action; RPG",
+            "fontPx": 19.2,
+            "time": 15.875,
+            "seconds": 2
+          },
+          {
+            "selector": "#rec-2 > div:nth-of-type(1)",
+            "text": "Sekiro",
+            "fontPx": 19.2,
+            "time": 16,
+            "seconds": 1.875
+          },
+          {
+            "selector": "#rec-2 > div:nth-of-type(2)",
+            "text": "Action",
+            "fontPx": 19.2,
+            "time": 16,
+            "seconds": 1.875
+          },
+          {
+            "selector": "#rec-3 > div:nth-of-type(1)",
+            "text": "Bloodborne",
+            "fontPx": 19.2,
+            "time": 16.25,
+            "seconds": 1.625
+          },
+          {
+            "selector": "#rec-3 > div:nth-of-type(2)",
+            "text": "Action",
+            "fontPx": 19.2,
+            "time": 16.25,
+            "seconds": 1.625
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(1)",
+            "text": "🎯 Genre",
+            "fontPx": 22.4,
+            "time": 3.5,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(3)",
+            "text": "🕹️ Player Style",
+            "fontPx": 22.4,
+            "time": 3.5,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(5)",
+            "text": "💰 Price Range (₹)",
+            "fontPx": 22.4,
+            "time": 3.625,
+            "seconds": 2.375
+          },
+          {
+            "selector": "[data-start=\"4.3\"]",
+            "text": "🔧 Options",
+            "fontPx": 22.4,
+            "time": 4.375,
+            "seconds": 1.625
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Steam Discovery\" (2 words) is on screen 0.36 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Steam Discovery",
+        "selector": "#outro-logo > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 630.77,
+          "y": 473.91,
+          "width": 658.45,
+          "height": 100.18
+        },
+        "time": 17.641,
+        "words": 2,
+        "seconds": 0.363,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 17.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.625,
+            "opacity": 0.35,
+            "heightPx": 97
+          },
+          {
+            "time": 17.75,
+            "opacity": 0.84,
+            "heightPx": 100
+          },
+          {
+            "time": 17.875,
+            "opacity": 0.99,
+            "heightPx": 101
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 144
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

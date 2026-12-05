@@ -1,0 +1,329 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": true,
+  "lint": {
+    "ok": false,
+    "errorCount": 8,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "#scene-hero",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "root_missing_dimensions",
+        "severity": "error",
+        "message": "Root composition is missing `data-width` or `data-height`.",
+        "selector": "#scene-hero",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Set numeric `data-width` and `data-height` on the entry composition root."
+      },
+      {
+        "code": "timeline_id_mismatch",
+        "severity": "error",
+        "message": "Timeline registered as \"main\" but no element has data-composition-id=\"main\". The runtime cannot auto-nest this timeline.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Change window.__timelines[\"main\"] to match the data-composition-id attribute, or vice versa."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: opacity 0.3s ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": "#scene-hero",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: all 150ms ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".metric-chip",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: all 200ms ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".game-card",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: transform 300ms ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".game-card img",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: all 150ms ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".game-card .stat-chip",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: all 150ms ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".pca-dot",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "placeholder_media_url",
+        "severity": "error",
+        "message": "<img> uses a placeholder URL that will 404 at render time: https://via.placeholder.com/460x215/1a2744/4a90d9?text=Elden+Ring",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Replace with a real media URL. Placeholder domains will 404 at render time."
+      },
+      {
+        "code": "placeholder_media_url",
+        "severity": "error",
+        "message": "<img> uses a placeholder URL that will 404 at render time: https://via.placeholder.com/460x215/1a2744/4a90d9?text=Hades",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Replace with a real media URL. Placeholder domains will 404 at render time."
+      },
+      {
+        "code": "placeholder_media_url",
+        "severity": "error",
+        "message": "<img> uses a placeholder URL that will 404 at render time: https://via.placeholder.com/460x215/1a2744/4a90d9?text=Balatro",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Replace with a real media URL. Placeholder domains will 404 at render time."
+      },
+      {
+        "code": "placeholder_media_url",
+        "severity": "error",
+        "message": "<img> uses a placeholder URL that will 404 at render time: https://via.placeholder.com/460x215/1a2744/4a90d9?text=Cyberpunk",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Replace with a real media URL. Placeholder domains will 404 at render time."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: russo one, chakra petch. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Pradeep Yedage\\Desktop\\PROJECTS\\Steam-Game-Discovery-System\\brag-output\\composition\\my-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 0,
+    "samples": [],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": false,
+      "reason": "the check stopped before looking for faces under text"
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [],
+    "checked": 0,
+    "passed": 0
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "step": 0,
+    "samples": 0
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available",
+    "remoteNotInspected": [
+      "https://via.placeholder.com/460x215/1a2744/4a90d9"
+    ]
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

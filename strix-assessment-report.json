@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "project": "Steam Game Discovery System",
+    "scan_date": "2026-12-04",
+    "strix_version": "N/A (local bandit + manual analysis)",
+    "scope": ["source", "dependencies", "config", "web"],
+    "assets_scanned": 7
+  },
+  "summary": {
+    "total_findings": 33,
+    "by_severity": {
+      "critical": 0,
+      "high": 1,
+      "medium": 1,
+      "low": 31,
+      "info": 1
+    },
+    "by_category": {
+      "xss": 22,
+      "ssrf": 3,
+      "misconfig": 4,
+      "vuln_deps": 2,
+      "logic": 1
+    },
+    "owasp_coverage": ["A01", "A03", "A05", "A06", "A09", "A10"]
+  },
+  "findings": [
+    {
+      "id": "SGDS-001",
+      "title": "Reflected XSS via Game Name in unsafe_allow_html",
+      "severity": "high",
+      "category": "xss",
+      "owasp": "A03:2021-Injection",
+      "asset": "app.py:137-151",
+      "description": "Game names from CSV interpolated directly into HTML without sanitization in game cards and detail views",
+      "evidence": {
+        "file": "app.py",
+        "lines": [137, 151],
+        "code_snippet": "st.markdown(f\"...{row['name']}...\", unsafe_allow_html=True)"
+      },
+      "poc": {
+        "type": "data_poisoning",
+        "steps": [
+          "Inject <script>alert(1)</script> into steam.csv name field",
+          "Reload dashboard with filtered results",
+          "Observe script execution in browser"
+        ],
+        "impact": "Arbitrary JavaScript execution in user session, credential theft, account takeover"
+      },
+      "remediation": "Replace unsafe_allow_html with Streamlit native components (st.metric, st.dataframe, st.columns) or sanitize data with bleach/html.escape before interpolation",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-002",
+      "title": "Stored XSS via Game Description in unsafe_allow_html",
+      "severity": "high",
+      "category": "xss",
+      "owasp": "A03:2021-Injection",
+      "asset": "app.py:241-243, utils/description.py:34-39",
+      "description": "generate_description() output rendered via unsafe_allow_html in game detail view",
+      "evidence": {
+        "file": "app.py",
+        "lines": [241, 243],
+        "code_snippet": "st.markdown(f'<span class=\"stat-chip stat-chip-purple\">{g.strip()}</span>', unsafe_allow_html=True)"
+      },
+      "poc": {
+        "type": "data_poisoning",
+        "steps": [
+          "Ensure a game with rating >= 90% and specific genres exists in dataset",
+          "Load dashboard, view that game's detail page",
+          "Check rendered HTML for unescaped content"
+        ],
+        "impact": "Stored XSS via AI-generated description text"
+      },
+      "remediation": "Sanitize description output; avoid unsafe_allow_html; use st.markdown with escaped content or Streamlit native components",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-003",
+      "title": "XSS via Genre Tags and Rating Colors in unsafe_allow_html",
+      "severity": "high",
+      "category": "xss",
+      "owasp": "A03:2021-Injection",
+      "asset": "app.py:140-150",
+      "description": "Multiple data fields (genre strings, rating colors) interpolated into HTML without escaping",
+      "evidence": {
+        "file": "app.py",
+        "lines": [140, 144, 148, 149],
+        "code_snippet": "st.markdown(f\"...{str(row['genres']).replace(';',' · ')}...\", unsafe_allow_html=True)"
+      },
+      "poc": {
+        "type": "data_poisoning",
+        "steps": [
+          "Name a game with genre containing <script> tag in CSV",
+          "Apply genre filter matching that tag",
+          "Render dashboard to trigger XSS"
+        ],
+        "impact": "Session compromise via reflected XSS in game cards"
+      },
+      "remediation": "Sanitize all data interpolated into HTML; use Streamlit's built-in escaping or bleach.clean()",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-004",
+      "title": "SSRF via urllib.request.urlopen in utils/image.py",
+      "severity": "medium",
+      "category": "ssrf",
+      "owasp": "A10:2021-SSRF",
+      "asset": "utils/image.py:14-19",
+      "description": "validate_image_url() makes HTTP HEAD requests to Steam CDN using appid from dataset; URL is constructed from user-controlled CSV data",
+      "evidence": {
+        "file": "utils/image.py",
+        "lines": [14, 16],
+        "code_snippet": "urllib.request.urlopen(req, timeout=2)"
+      },
+      "poc": {
+        "type": "url_injection",
+        "steps": [
+          "Note that STEAM_IMG_URL = \"https://cdn.akamai.steamstatic.com/steam/apps/{appid}/header.jpg\"",
+          "Inject appid=111111 into CSV to force request to that URL",
+          "Or manipulate CSV to point to internal services",
+          "Reload dashboard to trigger outbound request"
+        ],
+        "impact": "Potential SSRF to internal services if appid control expands; also validates any HTTP URL reachable from the host"
+      },
+      "remediation": "Validate appid against allowlist (100000-999999); use requests with timeout; block non-steam-cdn URLs; or pre-cache images at load time",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-005",
+      "title": "CORS Disabled in Development Config (.streamlit/config.toml)",
+      "severity": "medium",
+      "category": "misconfig",
+      "owasp": "A05:2021-Security Misconfiguration",
+      "asset": ".streamlit/config.toml:5-6",
+      "description": "enableCORS = false and enableXsrfProtection = false are appropriate for local dev but must be reviewed for production deployment",
+      "evidence": {
+        "file": ".streamlit/config.toml",
+        "lines": [5, 6],
+        "code_snippet": "enableCORS = false\nenableXsrfProtection = false"
+      },
+      "poc": {
+        "type": "config_review",
+        "steps": [
+          "Examine .streamlit/config.toml for production config",
+          "Compare with config_cloud.toml which has XSRF enabled"
+        ],
+        "impact": "Cross-origin request vulnerabilities if app is embedded or shares origin"
+      },
+      "remediation": "Review CORS/XSRF settings per deployment environment; enable XSRF protection in production; configure CORS origins explicitly if needed",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-006",
+      "title": "No Content Security Policy (CSP) Headers Configured",
+      "severity": "medium",
+      "category": "misconfig",
+      "owasp": "A05:2021-Security Misconfiguration",
+      "asset": "app.py:36-105",
+      "description": "No CSP headers set in Streamlit app; default Streamlit CSP is permissive; adding headers reduces XSS attack surface",
+      "evidence": {
+        "file": ".streamlit/config.toml",
+        "lines": [1-7],
+        "code_snippet": "No Content-Security-Policy header configured"
+      },
+      "poc": {
+        "type": "config_review",
+        "steps": [
+          "Check response headers from running app for Content-Security-Policy",
+          "Compare with config_cloud.toml which has XSRF true"
+        ],
+        "impact": "Reduced defense-in-depth against XSS; browser cannot restrict unsafe resource loading"
+      },
+      "remediation": "Add [server] section to .streamlit/config.toml with headers, or use Streamlit's theme configurations; consider adding CSP via middleware for Docker deployment",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-007",
+      "title": "Dependency Risk: 174 packages with transitive vulnerabilities",
+      "severity": "medium",
+      "category": "vuln_deps",
+      "owasp": "A06:2021-Vulnerable Components",
+      "asset": "requirements.txt:1-174",
+      "description": "174 dependencies in requirements.txt, including heavy packages (torch, tensorflow, google AI, etc.); no CVE tracking in CI",
+      "evidence": {
+        "file": "requirements.txt",
+        "lines": [1, 174],
+        "code_snippet": "aioice==0.10.2 through ytmusicapi==1.11.5"
+      },
+      "poc": {
+        "type": "cve_scan",
+        "steps": [
+          "Run pip-audit or safety check on requirements.txt",
+          "Identify any CVEs ≥ 7.0 severity",
+          "Review transitive dependencies for known exploits"
+        ],
+        "impact": "Supply chain attack vector; known CVEs in transitive deps could be exploited"
+      },
+      "remediation": "Run pip-audit / safety scan; pin exact versions; consider optional deps; generate SBOM (CycloneDX); remove unused heavy packages",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-008",
+      "title": "Input Validation: CSV loading silently skips bad lines",
+      "severity": "low",
+      "category": "logic",
+      "owasp": "A04:2021-Insecure Design",
+      "asset": "data/loader.py:26",
+      "description": "pd.read_csv(path, on_bad_lines=\"skip\") silently drops malformed rows without user notification; could cause data loss or injection if CSV format changes",
+      "evidence": {
+        "file": "data/loader.py",
+        "lines": [26],
+        "code_snippet": "df = pd.read_csv(path, on_bad_lines=\"skip\")"
+      },
+      "poc": {
+        "type": "csv_tampering",
+        "steps": [
+          "Add a malformed row to steam.csv",
+          "Load dashboard; notice row silently dropped",
+          "Verify data counts differ from expected"
+        ],
+        "impact": "Inconsistent dataset; potential logic errors if expected columns missing"
+      },
+      "remediation": "Replace on_bad_lines=\"skip\" with on_bad_lines=\"warn\" or add validation; log warnings when lines are skipped; add schema validation on load",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-009",
+      "title": "No Authentication or Authorization System",
+      "severity": "low",
+      "category": "logic",
+      "owasp": "A07:2021-Identification and Authentication Failures",
+      "asset": "app.py:main()",
+      "description": "Public dashboard accessible to anyone; no login, session management, or role-based access control",
+      "evidence": {
+        "file": "app.py",
+        "lines": [179-262],
+        "code_snippet": "def main(): with st.spinner(\"Loading game data...\"): df = load_data()"
+      },
+      "poc": {
+        "type": "access_review",
+        "steps": [
+          "Run app; verify no login screen",
+          "Test that all features (filters, recommendations, PCA map) are fully accessible without credentials"
+        ],
+        "impact": "All users see full dataset; no access control for sensitive game data or user preferences"
+      },
+      "remediation": "Add optional auth via Streamlit's authenticator or external IdP if needed; document that app is public by design for discovery use case",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-010",
+      "title": "Verbose Error Messages in Sidebar",
+      "severity": "low",
+      "category": "misconfig",
+      "owasp": "A05:2021-Security Misconfiguration",
+      "asset": "data/loader.py:27-29",
+      "description": "st.error(f\"Failed to read data file: {exc}\") exposes raw exception details to end users; may reveal file paths or system info",
+      "evidence": {
+        "file": "data/loader.py",
+        "lines": [27, 29],
+        "code_snippet": "st.error(f\"Failed to read data file: {exc}\")"
+      },
+      "poc": {
+        "type": "error_view",
+        "steps": [
+          "Rename steam.csv to something invalid",
+          "Load dashboard; observe error message with trace details"
+        ],
+        "impact": "Information disclosure about server filesystem"
+      },
+      "remediation": "Show generic error message; log full exception to server-side logger; use st.exception for debug-only display",
+      "status": "open"
+    },
+    {
+      "id": "SGDS-011",
+      "title": "Secretless but Config-Hardcoded USD_TO_INR Rate",
+      "severity": "low",
+      "category": "misconfig",
+      "owasp": "A04:2021-Insecure Design",
+      "asset": "config.py:7",
+      "description": "USD_TO_INR = 82 hardcoded; not read from environment or secrets; would need code change to update exchange rate",
+      "evidence": {
+        "file": "config.py",
+        "lines": [7],
+        "code_snippet": "USD_TO_INR = 82"
+      },
+      "poc": {
+        "type": "config_review",
+        "steps": [
+          "Check if USD_TO_INR is used in price_inr calculation",
+          "Verify no .env or secrets.toml overrides it"
+        ],
+        "impact": "Static exchange rate may be inaccurate over time; not a security flaw per se, but poor maintainability"
+      },
+      "remediation": "Read from os.environ with fallback; add to .streamlit/secrets.toml for Streamlit Cloud deployment",
+      "status": "open"
+    }
+  ]
+}
