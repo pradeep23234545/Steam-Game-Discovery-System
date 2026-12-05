@@ -1,7 +1,7 @@
 [server]
 headless = true
 address = "0.0.0.0"
-port = 8081
+port = 8501
 enableXsrfProtection = true
 enableCORS = false
 
@@ -13,4 +13,4 @@ enableCORS = false
 [browser]
 gatherUsageStats = false
 serverAddress = "0.0.0.0"
-serverPort = 8081
+serverPort = 8501
