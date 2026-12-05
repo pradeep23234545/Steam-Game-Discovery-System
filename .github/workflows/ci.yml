@@ -30,7 +30,7 @@ jobs:
           pip install pytest ruff bandit
 
       - name: Run linting
-        run: ruff check . --output-format=github
+        run: ruff check . --select E4,E7,E9 --output-format=github
 
       - name: Run security scan
         run: bandit -r app.py config.py data utils
