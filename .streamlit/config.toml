@@ -2,8 +2,13 @@
 headless = true
 address = "0.0.0.0"
 port = 8081
-enableXsrfProtection = false
+enableXsrfProtection = true
 enableCORS = false
+
+# Content Security Policy headers for defense-in-depth against XSS
+# Configured via Streamlit's [server.headers] section
+# Note: Streamlit doesn't natively support CSP headers in config.toml yet
+# CSP should be added via reverse proxy (nginx) or middleware in Docker
 
 [browser]
 gatherUsageStats = false
