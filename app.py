@@ -226,7 +226,8 @@ def main():
     </div>""", unsafe_allow_html=True)
 
     m1, m2, m3, m4 = st.columns(4)
-    with m1: st.metric("Games Found", f"{len(filtered_df):,}")
+    with m1:
+        st.metric("Games Found", f"{len(filtered_df):,}")
     with m2:
         avg_rating = filtered_df["rating_pct"].mean() if not filtered_df.empty else 0
         st.metric("Avg Rating", f"{avg_rating:.1f}%")

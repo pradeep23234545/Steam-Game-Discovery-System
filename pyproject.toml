@@ -5,10 +5,11 @@ description = "Streamlit dashboard for discovering and comparing Steam games"
 requires-python = ">=3.11"
 dependencies = [
     "altair==6.0.0",
-    "bleach==6.3.0",
+    "bleach==6.4.0",
     "numpy==2.4.4",
     "pandas==3.0.2",
     "plotly==6.7.0",
     "scikit-learn==1.8.0",
-    "streamlit==1.56.0",
+    "pillow==13.0.0",
+    "streamlit==1.68.0",
 ]

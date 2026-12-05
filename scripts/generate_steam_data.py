@@ -1,5 +1,6 @@
 """Generate a synthetic 10k-row Steam dataset matching steam.csv schema."""
-import random, csv
+import csv
+import random
 random.seed(42)
 
 GENRES = ["Action","Adventure","RPG","Strategy","Simulation","Indie","Sports","Racing","Horror","Puzzle","Casual"]
